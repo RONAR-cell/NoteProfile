@@ -1,0 +1,29 @@
+name: smart_notes
+description: Smart Notes - A secure note-taking app with Supabase.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  supabase_flutter: ^2.9.1
+  shared_preferences: ^2.5.3
+  flutter_local_notifications: ^19.0.0
+  timezone: ^0.10.0
+  image_picker: ^1.1.2
+  intl: ^0.20.2
+  go_router: ^15.1.2
+  equatable: ^2.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

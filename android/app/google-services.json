@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "473146569149",
+    "project_id": "student-portfolio-8673c",
+    "storage_bucket": "student-portfolio-8673c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473146569149:android:df6a06cd58077d52cd62d4",
+        "android_client_info": {
+          "package_name": "com.smartnotes.smart_notes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZ4L5fIsHHfmjmaX-fDNmNS4VwHCf0R6I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "smart-notes-supabase",
+  "private": true,
+  "scripts": {
+    "supabase:login": "supabase login",
+    "supabase:init": "supabase init",
+    "supabase:link": "supabase link --project-ref bhhplazgrbnwsuyprvhi",
+    "supabase:push": "supabase db push"
+  },
+  "devDependencies": {
+    "supabase": "^2.106.0"
+  }
+}

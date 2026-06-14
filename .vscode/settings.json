@@ -1,0 +1,6 @@
+{
+  "dart.analysisExcludedFolders": [
+    "node_modules",
+    "build"
+  ]
+}
